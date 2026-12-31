@@ -1,0 +1,6 @@
+@ShipmentManagementAPI_HostAddress = http://localhost:5265
+
+GET {{ShipmentManagementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
